@@ -1,6 +1,11 @@
 owner: dahliacreative
 repo: perch-status
 
+# When a check fails, Upptime opens an issue here; assigning Simon makes the
+# GitHub app push it to his phone (and watch) within five minutes.
+assignees:
+  - dahliacreative
+
 # What gets checked, every five minutes, from GitHub — nothing here runs on
 # Vercel or Railway, so the page still loads when Perch doesn't. Named for the
 # family or school reading it, not for the providers.
@@ -11,7 +16,7 @@ sites:
     url: https://hq.learnwithperch.co.uk/login
   # Up only when the database answers too (apps/api /health).
   - name: Perch service and database
-    url: https://api-live-production-8ebc.up.railway.app/health
+    url: https://api.learnwithperch.co.uk/health
   - name: Demo school (playground)
     url: https://learnwithperch.vercel.app/login
 
