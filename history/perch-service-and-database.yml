@@ -1,7 +1,7 @@
-url: https://api-live-production-8ebc.up.railway.app/health
+url: https://api.learnwithperch.co.uk/health
 status: up
 code: 200
-responseTime: 276
-lastUpdated: 2026-12-07T03:58:10.892Z
+responseTime: 252
+lastUpdated: 2026-12-08T07:59:34.767Z
 startTime: 2026-11-10T18:01:01.059Z
 generator: Upptime <https://github.com/upptime/upptime>
